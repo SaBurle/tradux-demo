@@ -2,6 +2,8 @@
 
 Tradução de conversa em tempo real com fone: uma pessoa fala, a outra ouve a tradução e lê a legenda na tela.
 
+**Demo ao vivo:** https://tradux-demo.pages.dev
+
 > Esta é uma **demonstração**. O app real está ativo, em repositório privado.
 
 | Celular | Menu |
